@@ -8172,14 +8172,14 @@
         },
         {
           "name": "Relevé de jambes",
-          "kg": "",
+          "kg": "3",
           "ss": false,
           "series": [
             {
               "reps": "15"
             },
             {
-              "reps": ""
+              "reps": "13"
             },
             {
               "reps": ""
