@@ -8210,7 +8210,7 @@
         },
         {
           "name": "Dips",
-          "kg": "12",
+          "kg": "12.9",
           "ss": false,
           "series": [
             {
@@ -8226,7 +8226,7 @@
         },
         {
           "name": "Traction supination",
-          "kg": "",
+          "kg": "5.7",
           "ss": true,
           "series": [
             {
