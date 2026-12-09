@@ -8351,7 +8351,7 @@
           "ss": true,
           "series": [
             {
-              "reps": ""
+              "reps": "15"
             },
             {
               "reps": ""
@@ -8411,7 +8411,7 @@
         },
         {
           "name": "Tirage horizontal",
-          "kg": "12",
+          "kg": "12.9",
           "ss": false,
           "series": [
             {
