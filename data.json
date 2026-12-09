@@ -8389,13 +8389,13 @@
               "reps": "10"
             },
             {
-              "reps": ""
+              "reps": "8"
             }
           ]
         },
         {
           "name": "Dips",
-          "kg": "",
+          "kg": "8.1",
           "ss": false,
           "series": [
             {
