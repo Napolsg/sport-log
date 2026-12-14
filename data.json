@@ -8290,7 +8290,7 @@
         }
       ],
       "type": "A — Superset",
-      "done": true
+      "done": false
     },
     "2026-12-08": {
       "exercises": [
@@ -8527,6 +8527,9 @@
       ],
       "type": "Core",
       "done": false
+    },
+    "2026-12-14": {
+      "exercises": []
     }
   },
   "savedExos": [
