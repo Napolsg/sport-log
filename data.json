@@ -8242,7 +8242,7 @@
         },
         {
           "name": "Pompes pieds levés",
-          "kg": "",
+          "kg": "8.1",
           "ss": false,
           "series": [
             {
@@ -8290,7 +8290,7 @@
         }
       ],
       "type": "A — Superset",
-      "done": false
+      "done": true
     },
     "2026-12-08": {
       "exercises": [
